@@ -62,22 +62,23 @@ yamiBook 就是为解决这些问题而生：**一个全键盘可用的、悬浮
 ## 界面预览
 
 <p align="center">
-  <img width="500" src="images/screenshots/快捷键唤醒.png" alt="快捷键唤起书签视图">
-  <img width="500" src="images/screenshots/支持快速搜索.png" alt="快速搜索">
+  <img width="400" src="images/screenshots/快捷键唤醒.png" alt="快捷键唤起书签视图">
+  <img width="400" src="images/screenshots/支持快速搜索.png" alt="快速搜索">
   <br><em>按 <kbd>Alt+E</kbd> 唤起悬浮窗 · 输入即模糊搜索全部书签</em>
 </p>
 
 <p align="center">
-  <img width="500" src="images/screenshots/自定义快捷键.png" alt="自定义快捷键">
-  <img width="500" src="images/screenshots/支持拖拉调整位置和分夹分类也支持移动或者复制的私人书签.png" alt="拖拽调整位置与分类">
+  <img width="400" src="images/screenshots/自定义快捷键.png" alt="自定义快捷键">
+  <img width="400" src="images/screenshots/支持拖拉调整位置和分夹分类也支持移动或者复制的私人书签.png" alt="拖拽调整位置与分类">
   <br><em>快捷键可在 Chrome 中自定义并支持全局 · 卡片可拖拽调整顺序、拖到分类 Tab 移动、复制到浏览器书签或私人书签</em>
 </p>
 
 <p align="center">
-  <img width="500" src="images/screenshots/支持按文件夹分享导入或者失效扫描.png" alt="按文件夹分享、导入、失效扫描">
-  <img width="500" src="images/screenshots/支持私人书签设置密码且独立于浏览器书签.png" alt="私人书签独立且支持密码">
+  <img width="400" src="images/screenshots/支持按文件夹分享导入或者失效扫描.png" alt="按文件夹分享、导入、失效扫描">
+  <img width="400" src="images/screenshots/支持私人书签设置密码且独立于浏览器书签.png" alt="私人书签独立且支持密码">
   <br><em>右键分类可分享 / 导入 / 失效扫描 · 私人书签独立存储并支持密码保护</em>
 </p>
+
 
 
 ## 安装
