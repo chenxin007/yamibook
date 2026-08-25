@@ -1,0 +1,18 @@
+{
+  "extName": {
+    "message": "yamiBook",
+    "description": "The name of the extension"
+  },
+  "extDescription": {
+    "message": "Una extensión rápida y ligera que te ayuda a encontrar y abrir marcadores al instante, directamente desde tu teclado.",
+    "description": "The description of the extension"
+  },
+  "searchPlaceholder": {
+    "message": "Buscar marcadores...",
+    "description": "Placeholder text shown in the search input field"
+  },
+  "commandDescription": {
+    "message": "Abrir lanzador de marcadores",
+    "description": "Description of the keyboard shortcut command"
+  }
+}

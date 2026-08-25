@@ -1,0 +1,28 @@
+.DS_Store
+build/
+node_modules/
+dist/
+*.log
+
+
+# 插件私钥、密钥
+*.pem
+*.key
+# 本地配置、环境变量
+*.env
+config.json
+# IDE缓存
+.vscode/
+.idea/
+# 依赖、打包文件
+dist/
+build/
+node_modules/
+# 系统垃圾
+.DS_Store
+Thumbs.db
+# 日志
+*.log
+# 截图
+截图
+

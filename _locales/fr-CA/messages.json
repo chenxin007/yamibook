@@ -1,0 +1,18 @@
+{
+  "extName": {
+    "message": "yamiBook",
+    "description": "The name of the extension"
+  },
+  "extDescription": {
+    "message": "Une extension rapide et légère qui vous aide à trouver et ouvrir vos favoris instantanément, directement depuis votre clavier.",
+    "description": "The description of the extension"
+  },
+  "searchPlaceholder": {
+    "message": "Rechercher des favoris...",
+    "description": "Placeholder text shown in the search input field"
+  },
+  "commandDescription": {
+    "message": "Ouvrir le lanceur de favoris",
+    "description": "Description of the keyboard shortcut command"
+  }
+}

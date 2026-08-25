@@ -1,0 +1,18 @@
+{
+  "extName": {
+    "message": "yamiBook",
+    "description": "The name of the extension"
+  },
+  "extDescription": {
+    "message": "Nopea ja kevyt laajennus, jonka avulla löydät ja avaat kirjanmerkit välittömästi – suoraan näppäimistöltäsi.",
+    "description": "The description of the extension"
+  },
+  "searchPlaceholder": {
+    "message": "Etsi kirjanmerkeistä...",
+    "description": "Placeholder text shown in the search input field"
+  },
+  "commandDescription": {
+    "message": "Avaa kirjanmerkkikäynnistin",
+    "description": "Description of the keyboard shortcut command"
+  }
+}

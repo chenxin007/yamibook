@@ -1,0 +1,18 @@
+{
+  "extName": {
+    "message": "yamiBook",
+    "description": "The name of the extension"
+  },
+  "extDescription": {
+    "message": "Ett snabbt och lätt tillägg som hjälper dig att hitta och öppna bokmärken direkt – direkt från ditt tangentbord.",
+    "description": "The description of the extension"
+  },
+  "searchPlaceholder": {
+    "message": "Sök bland bokmärken...",
+    "description": "Placeholder text shown in the search input field"
+  },
+  "commandDescription": {
+    "message": "Öppna bokmärkesstartprogram",
+    "description": "Description of the keyboard shortcut command"
+  }
+}

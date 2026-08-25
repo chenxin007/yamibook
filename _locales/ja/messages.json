@@ -1,0 +1,18 @@
+{
+  "extName": {
+    "message": "yamiBook",
+    "description": "The name of the extension"
+  },
+  "extDescription": {
+    "message": "高速かつ軽量な拡張機能で、キーボードからすぐにブックマークを検索・開くことができます。",
+    "description": "The description of the extension"
+  },
+  "searchPlaceholder": {
+    "message": "ブックマークを検索...",
+    "description": "Placeholder text shown in the search input field"
+  },
+  "commandDescription": {
+    "message": "ブックマークランチャーを開く",
+    "description": "Description of the keyboard shortcut command"
+  }
+}

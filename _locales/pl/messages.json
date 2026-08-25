@@ -1,0 +1,18 @@
+{
+  "extName": {
+    "message": "yamiBook",
+    "description": "The name of the extension"
+  },
+  "extDescription": {
+    "message": "Szybkie i lekkie rozszerzenie, które pomaga natychmiast znaleźć i otworzyć zakładki - prosto z klawiatury.",
+    "description": "The description of the extension"
+  },
+  "searchPlaceholder": {
+    "message": "Szukaj zakładek...",
+    "description": "Placeholder text shown in the search input field"
+  },
+  "commandDescription": {
+    "message": "Otwórz uruchamiacz zakładek",
+    "description": "Description of the keyboard shortcut command"
+  }
+}

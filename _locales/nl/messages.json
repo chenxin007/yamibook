@@ -1,0 +1,18 @@
+{
+  "extName": {
+    "message": "yamiBook",
+    "description": "The name of the extension"
+  },
+  "extDescription": {
+    "message": "Een snelle en lichte extensie die je helpt om bladwijzers direct te vinden en te openen – rechtstreeks vanaf je toetsenbord.",
+    "description": "The description of the extension"
+  },
+  "searchPlaceholder": {
+    "message": "Bladwijzers zoeken...",
+    "description": "Placeholder text shown in the search input field"
+  },
+  "commandDescription": {
+    "message": "Bladwijzerlauncher openen",
+    "description": "Description of the keyboard shortcut command"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "extName": {
+    "message": "yamiBook",
+    "description": "The name of the extension"
+  },
+  "extDescription": {
+    "message": "一款快速轻便的扩展程序，帮助您通过键盘即时查找和打开书签。",
+    "description": "The description of the extension"
+  },
+  "searchPlaceholder": {
+    "message": "搜索书签...",
+    "description": "Placeholder text shown in the search input field"
+  },
+  "commandDescription": {
+    "message": "打开书签启动器",
+    "description": "Description of the keyboard shortcut command"
+  }
+}

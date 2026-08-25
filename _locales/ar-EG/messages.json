@@ -1,0 +1,18 @@
+{
+  "extName": {
+    "message": "yamiBook",
+    "description": "The name of the extension"
+  },
+  "extDescription": {
+    "message": "إضافة سريعة وخفيفة الوزن تساعدك في العثور على الإشارات المرجعية وفتحها فورًا - مباشرة من لوحة المفاتيح.",
+    "description": "The description of the extension"
+  },
+  "searchPlaceholder": {
+    "message": "ابحث في الإشارات المرجعية...",
+    "description": "Placeholder text shown in the search input field"
+  },
+  "commandDescription": {
+    "message": "فتح مشغّل الإشارات المرجعية",
+    "description": "Description of the keyboard shortcut command"
+  }
+}

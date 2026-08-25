@@ -1,0 +1,18 @@
+{
+  "extName": {
+    "message": "yamiBook",
+    "description": "The name of the extension"
+  },
+  "extDescription": {
+    "message": "A fast and lightweight extension that helps you find and open bookmarks instantly - right from your keyboard.",
+    "description": "The description of the extension"
+  },
+  "searchPlaceholder": {
+    "message": "Search bookmarks...",
+    "description": "Placeholder text shown in the search input field"
+  },
+  "commandDescription": {
+    "message": "Open bookmark launcher",
+    "description": "Description of the keyboard shortcut command"
+  }
+}

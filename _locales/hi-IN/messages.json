@@ -1,0 +1,18 @@
+{
+  "extName": {
+    "message": "yamiBook",
+    "description": "The name of the extension"
+  },
+  "extDescription": {
+    "message": "एक तेज़ और हल्का एक्सटेंशन जो आपको अपने कीबोर्ड से सीधे बुकमार्क खोजने और खोलने में मदद करता है।",
+    "description": "The description of the extension"
+  },
+  "searchPlaceholder": {
+    "message": "बुकमार्क खोजें...",
+    "description": "Placeholder text shown in the search input field"
+  },
+  "commandDescription": {
+    "message": "बुकमार्क लॉन्चर खोलें",
+    "description": "Description of the keyboard shortcut command"
+  }
+}

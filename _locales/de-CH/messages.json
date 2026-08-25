@@ -1,0 +1,18 @@
+{
+  "extName": {
+    "message": "yamiBook",
+    "description": "The name of the extension"
+  },
+  "extDescription": {
+    "message": "Eine schnelle und schlanke Erweiterung, mit der Sie Lesezeichen sofort finden und öffnen können – direkt über Ihre Tastatur.",
+    "description": "The description of the extension"
+  },
+  "searchPlaceholder": {
+    "message": "Lesezeichen durchsuchen...",
+    "description": "Placeholder text shown in the search input field"
+  },
+  "commandDescription": {
+    "message": "Lesezeichen-Launcher öffnen",
+    "description": "Description of the keyboard shortcut command"
+  }
+}

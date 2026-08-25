@@ -1,0 +1,18 @@
+{
+  "extName": {
+    "message": "yamiBook",
+    "description": "The name of the extension"
+  },
+  "extDescription": {
+    "message": "Un'estensione veloce e leggera che ti aiuta a trovare e aprire i segnalibri all'istante, direttamente dalla tastiera.",
+    "description": "The description of the extension"
+  },
+  "searchPlaceholder": {
+    "message": "Cerca nei segnalibri...",
+    "description": "Placeholder text shown in the search input field"
+  },
+  "commandDescription": {
+    "message": "Apri launcher dei segnalibri",
+    "description": "Description of the keyboard shortcut command"
+  }
+}

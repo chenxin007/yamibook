@@ -1,0 +1,18 @@
+{
+  "extName": {
+    "message": "yamiBook",
+    "description": "The name of the extension"
+  },
+  "extDescription": {
+    "message": "একটি দ্রুত এবং হালকা এক্সটেনশন যা আপনাকে আপনার কীবোর্ড থেকে সরাসরি বুকমার্ক খুঁজে পেতে এবং খুলতে সাহায্য করে।",
+    "description": "The description of the extension"
+  },
+  "searchPlaceholder": {
+    "message": "বুকমার্কগুলি অনুসন্ধান করুন...",
+    "description": "Placeholder text shown in the search input field"
+  },
+  "commandDescription": {
+    "message": "বুকমার্ক লঞ্চার খুলুন",
+    "description": "Description of the keyboard shortcut command"
+  }
+}

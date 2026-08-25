@@ -1,0 +1,18 @@
+{
+  "extName": {
+    "message": "yamiBook",
+    "description": "The name of the extension"
+  },
+  "extDescription": {
+    "message": "En hurtig og let udvidelse, der hjælper dig med at finde og åbne bogmærker med det samme – direkte fra tastaturet.",
+    "description": "The description of the extension"
+  },
+  "searchPlaceholder": {
+    "message": "Søg i bogmærker...",
+    "description": "Placeholder text shown in the search input field"
+  },
+  "commandDescription": {
+    "message": "Åbn bogmærkestarter",
+    "description": "Description of the keyboard shortcut command"
+  }
+}
