@@ -62,28 +62,54 @@ yamiBook 就是为解决这些问题而生：**一个全键盘可用的、悬浮
 ## 界面预览
 
 <p align="center">
-  <img width="400" src="images/screenshots/快捷键唤醒.png" alt="快捷键唤起书签视图">
-  <img width="400" src="images/screenshots/支持快速搜索.png" alt="快速搜索">
-  <br><em>按 <kbd>Alt+E</kbd> 唤起悬浮窗 · 输入即模糊搜索全部书签</em>
+  <img width="100%" src="images/screenshots/自定义快捷键.png" alt="自定义快捷键">
+  <br><em>在扩展程序-键盘快捷键设置可以自定义并支持全局,个人体验按图中的快捷键设置最顺手</em>
 </p>
 
 <p align="center">
-  <img width="400" src="images/screenshots/自定义快捷键.png" alt="自定义快捷键">
-  <img width="400" src="images/screenshots/支持拖拉调整位置和分夹分类也支持移动或者复制的私人书签.png" alt="拖拽调整位置与分类">
-  <br><em>快捷键可在 Chrome 中自定义并支持全局 · 卡片可拖拽调整顺序、拖到分类 Tab 移动、复制到浏览器书签或私人书签</em>
+  <img width="100%" src="images/screenshots/快捷键唤醒.png" alt="快捷键唤起书签视图">
+  <br><em>按 <kbd>Alt+E</kbd> 任意页面按快捷键唤起 ·悬浮窗 · 支持切换白天/黑夜模式</em>
 </p>
 
 <p align="center">
-  <img width="400" src="images/screenshots/支持按文件夹分享导入或者失效扫描.png" alt="按文件夹分享、导入、失效扫描">
-  <img width="400" src="images/screenshots/支持私人书签设置密码且独立于浏览器书签.png" alt="私人书签独立且支持密码">
-  <br><em>右键分类可分享 / 导入 / 失效扫描 · 私人书签独立存储并支持密码保护</em>
+  <img width="100%" src="images/screenshots/快速搜索.png" alt="快速搜索">
+  <br><em>输入即模糊搜索全部书签</em>
 </p>
+
+<p align="center">
+  <img width="100%" src="images/screenshots/支持拖拉调整位置和分夹分类也支持移动或者复制的私人书签.png" alt="拖拽调整位置与分类">
+  <br><em>所有卡片可拖拽调整顺序、拖到分类 Tab 移动、复制到浏览器书签或私人书签</em>
+</p>
+
+<p align="center">
+  <img width="100%" src="images/screenshots/支持私人书签设置密码且独立于浏览器书签.png" alt="私人书签密码">
+  <br><em>可以设置独立于浏览器书签的个人私人书签空间，通过<kbd>Alt+R</kbd>可以快速切换，支持设置密码</em>
+</p>
+
+<p align="center">
+  <img width="100%" src="images/screenshots/支持按文件夹分享导入或者失效扫描.png" alt="按文件夹分享、导入、失效扫描">
+  <br><em>右键分类可快速分享 / 导入 / 失效扫描 / 批量删除</em>
+</p>
+
 
 
 
 ## 安装
 
-### 方式一：加载已解压的扩展（推荐体验最新代码）
+### 方式一：直接安装 .crx 离线包（最简单，推荐普通用户）
+
+1. 从本仓库根目录下载 [`yamiBook_V2.0.crx`](./yamiBook_V2.0.crx) 文件。
+2. 打开 Chrome（或 Edge 等 Chromium 内核浏览器），进入 `chrome://extensions/`。
+3. 右上角开启「开发者模式」。
+4. 将下载的 `yamiBook_V2.0.crx` 文件拖拽到扩展程序页面，浏览器会弹出安装确认提示。
+5. 点击「添加扩展程序」完成安装。
+6. 打开任意普通网页，按 `Alt+E` 唤起书签视图。
+
+> 注意：
+> - `chrome://` 页面、Chrome 应用商店等受保护页面无法注入，快捷键在这些页面无效（Chrome 安全限制，任何扩展都无法绕过）。
+> - 部分企业版 / 学校版 Chrome 可能限制安装非应用商店扩展，如遇拦截可改用「方式二」加载已解压的扩展。
+
+### 方式二：加载已解压的扩展（适合开发者 / 体验最新代码）
 
 1. `git clone` 本仓库，执行 `npm install && npm run build`，产物输出到 `dist/`。
 2. 打开 Chrome（或 Edge 等 Chromium 内核浏览器），进入 `chrome://extensions/`。
@@ -93,7 +119,7 @@ yamiBook 就是为解决这些问题而生：**一个全键盘可用的、悬浮
 
 > 注意：`chrome://` 页面、Chrome 应用商店等受保护页面无法注入，快捷键在这些页面无效（Chrome 安全限制，任何扩展都无法绕过）。
 
-### 方式二：从 Chrome 应用商店
+### 方式三：从 Chrome 应用商店
 
 本项目目前未上架商店，如需商店版可在 [Issues](https://github.com/) 中留言，我会根据反馈考虑上架。
 
@@ -139,7 +165,8 @@ yamibook/
 │   └── lib/               # bridge / messaging / bookmarks / favicon / icon
 ├── icons/                 # 扩展图标
 ├── _locales/              # 国际化文案
-└── dist/                  # 构建产物（加载此目录）
+├── dist/                  # 构建产物（加载此目录）
+└── yamiBook_V2.0.crx      # 打包后的离线安装包（拖入扩展页面即可安装）
 ```
 
 ## 本地开发

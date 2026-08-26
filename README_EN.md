@@ -60,26 +60,51 @@ All shortcuts can be customized at `chrome://extensions/shortcuts`, and can be s
 ## Screenshots
 
 <p align="center">
-  <img width="400" src="images/screenshots/快捷键唤醒.png" alt="Invoke the bookmark view with a hotkey">
-  <img width="400" src="images/screenshots/支持快速搜索.png" alt="Quick fuzzy search">
-  <br><em>Press <kbd>Alt+E</kbd> to invoke the overlay · type to fuzzy-search all bookmarks instantly</em>
+  <img width="100%" src="images/screenshots/自定义快捷键.png" alt="Customizable shortcuts">
+  <br><em>Shortcuts can be customized under Extensions → Keyboard shortcuts and support the global scope; the setup shown here is what I find most natural</em>
 </p>
 
 <p align="center">
-  <img width="400" src="images/screenshots/自定义快捷键.png" alt="Customizable shortcuts">
-  <img width="400" src="images/screenshots/支持拖拉调整位置和分夹分类也支持移动或者复制的私人书签.png" alt="Drag to reorder and re-categorize, move or copy private bookmarks">
-  <br><em>Shortcuts are customizable in Chrome and support the global scope · drag cards to reorder, drop onto a folder tab to move, and copy bookmarks to browser or private bookmarks</em>
+  <img width="100%" src="images/screenshots/快捷键唤醒.png" alt="Invoke the bookmark view with a hotkey">
+  <br><em>Press <kbd>Alt+E</kbd> on any page to invoke the floating window · supports light/dark theme switching</em>
 </p>
 
 <p align="center">
-  <img width="400" src="images/screenshots/支持按文件夹分享导入或者失效扫描.png" alt="Per-folder share, import and dead-link scan">
-  <img width="400" src="images/screenshots/支持私人书签设置密码且独立于浏览器书签.png" alt="Private bookmarks are independent and password-protected">
-  <br><em>Right-click a folder for share / import / dead-link scan · private bookmarks are stored independently with password protection</em>
+  <img width="100%" src="images/screenshots/快速搜索.png" alt="Quick fuzzy search">
+  <br><em>Type to instantly fuzzy-search all bookmarks</em>
+</p>
+
+<p align="center">
+  <img width="100%" src="images/screenshots/支持拖拉调整位置和分夹分类也支持移动或者复制的私人书签.png" alt="Drag to reorder and re-categorize">
+  <br><em>Drag cards to reorder, drop onto a folder tab to move, and copy to browser or private bookmarks</em>
+</p>
+
+<p align="center">
+  <img width="100%" src="images/screenshots/支持私人书签设置密码且独立于浏览器书签.png" alt="Private bookmarks with password">
+  <br><em>Set up a private bookmark space independent of browser bookmarks; switch quickly with <kbd>Alt+R</kbd>, supports password protection</em>
+</p>
+
+<p align="center">
+  <img width="100%" src="images/screenshots/支持按文件夹分享导入或者失效扫描.png" alt="Per-folder share, import and dead-link scan">
+  <br><em>Right-click a folder for quick share / import / dead-link scan / bulk delete</em>
 </p>
 
 ## Installation
 
-### Option 1: Load unpacked extension (recommended for the latest code)
+### Option 1: Install the .crx offline package (simplest, recommended for most users)
+
+1. Download the [`yamiBook_V2.0.crx`](./yamiBook_V2.0.crx) file from the repository root.
+2. Open Chrome (or any Chromium-based browser like Edge) and go to `chrome://extensions/`.
+3. Enable "Developer mode" in the top-right corner.
+4. Drag and drop the downloaded `yamiBook_V2.0.crx` file onto the extensions page — Chrome will show an install confirmation prompt.
+5. Click "Add extension" to complete the installation.
+6. Open any regular webpage and press `Alt+E` to invoke the bookmark view.
+
+> Notes:
+> - Protected pages such as `chrome://` and the Chrome Web Store cannot be injected into, so the shortcut won't work there (a Chrome security restriction that no extension can bypass).
+> - Some enterprise / school-managed Chrome builds may block non-Store extensions; if installation is blocked, use "Option 2" (load unpacked) instead.
+
+### Option 2: Load unpacked extension (for developers / latest code)
 
 1. `git clone` this repository, then run `npm install && npm run build` — the output goes to `dist/`.
 2. Open Chrome (or any Chromium-based browser like Edge) and go to `chrome://extensions/`.
@@ -89,7 +114,7 @@ All shortcuts can be customized at `chrome://extensions/shortcuts`, and can be s
 
 > Note: protected pages such as `chrome://` and the Chrome Web Store cannot be injected into, so the shortcut won't work there (a Chrome security restriction that no extension can bypass).
 
-### Option 2: Chrome Web Store
+### Option 3: Chrome Web Store
 
 This project is not on the store yet. If you'd like a store version, leave a comment in [Issues](https://github.com/) and I'll consider publishing it based on feedback.
 
@@ -135,7 +160,8 @@ yamibook/
 │   └── lib/               # bridge / messaging / bookmarks / favicon / icon
 ├── icons/                 # Extension icons
 ├── _locales/              # i18n messages
-└── dist/                  # Build output (load this directory)
+├── dist/                  # Build output (load this directory)
+└── yamiBook_V2.0.crx      # Packaged offline installer (drag onto the extensions page to install)
 ```
 
 ## Development
